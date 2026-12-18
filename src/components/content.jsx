@@ -58,6 +58,8 @@ and take the first step towards your dream. This training program is the perfect
         100% GUARANTEED RESULTS!!!
       </h3>
 
+      <CourseCTA></CourseCTA>
+
    <div className="training-details">
 
   <h2 className="training-main-title">

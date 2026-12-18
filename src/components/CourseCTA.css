@@ -1,3 +1,4 @@
+
 /* CTA SECTION */
 .course-cta {
   width: 100%;
@@ -27,12 +28,12 @@
 
 /* ENROLL BUTTON */
 .cta-enroll-btn {
-  padding: 14px 32px;
+  padding: 18px 42px;
   background: var(--neon);
   color: var(--midnight);
   border: none;
   border-radius: 8px;
-  font-size: 16px;
+  font-size: 26px;
   font-weight: 800;
   cursor: pointer;
   transition: 0.3s ease;
@@ -85,13 +86,32 @@
 /* CLOSE BUTTON */
 .form-close {
   position: absolute;
-  top: 10px;
+  top: 15px;
   right: 15px;
-  background: transparent;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--midnight);
+  color: #B7FF3C !important;
   border: none;
-  color: var(--midnight);
-  font-size: 28px;
+  border-radius: 50%;
+  font-family: Arial, sans-serif;
+  font-size: 30px !important;
+  font-weight: 400;
+  line-height: 1;
+  padding: 0;
   cursor: pointer;
+  z-index: 10;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-close:hover {
+  background: var(--neon);
+  color: var(--midnight);
+  transform: rotate(90deg);
 }
 
 /* FORM HEADING */
@@ -99,7 +119,7 @@
   color: var(--midnight);
   font-family: "Outfit", sans-serif;
   font-size: 27px;
-  margin: 0 0 8px;
+  margin: 0 40px 8px 0;
 }
 
 .form-subtitle {
@@ -199,37 +219,57 @@
   .cta-enroll-btn {
     width: 100%;
     max-width: 260px;
-    padding: 13px 20px;
-    font-size: 15px;
-  }
-
-  .form-overlay {
-    padding: 10px;
-  }
-
-  .form-box {
-    padding: 25px 18px;
-    max-height: 92vh;
-    border-radius: 12px;
-  }
-
-  .form-box h2 {
+    padding: 19px 24px;
     font-size: 23px;
   }
 
+  .form-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .form-box {
+    width: 100%;
+    max-width: 360px;
+    max-height: 85dvh;
+    overflow-y: auto;
+    padding: 22px 17px;
+    border-radius: 12px;
+  }
+
+  .form-close {
+    top: 9px;
+    right: 9px;
+    width: 31px;
+    height: 31px;
+    font-size: 22px;
+  }
+
+  .form-box h2 {
+    font-size: 22px;
+  }
+
+  .form-subtitle {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+
   .form-box label {
-    font-size: 13px;
+    font-size: 12px;
+    margin-bottom: 5px;
   }
 
   .form-box input,
   .form-box select,
   .form-box textarea {
-    padding: 11px;
-    font-size: 14px;
+    padding: 10px;
+    margin-bottom: 12px;
+    font-size: 13px;
   }
 
   .form-submit {
-    font-size: 15px;
+    padding: 12px;
+    font-size: 14px;
   }
 }
 
@@ -244,6 +284,18 @@
   }
 
   .form-box {
-    padding: 22px 14px;
+    max-width: 310px;
+    max-height: 82dvh;
+    padding: 19px 13px;
+  }
+
+  .form-box h2 {
+    font-size: 20px;
+  }
+
+  .form-close {
+    width: 28px;
+    height: 28px;
+    font-size: 20px;
   }
 }

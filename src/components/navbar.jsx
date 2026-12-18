@@ -44,9 +44,13 @@ function Navbar() {
       </div>
 
       {/* CTA Button */}
-      <a href="#contact" className="nav-cta">
-        Grab Offer <span>↗</span>
-      </a>
+      <button
+  type="button"
+  className="nav-cta"
+  onClick={() => window.dispatchEvent(new Event("openCourseForm"))}
+>
+  Grab Offer <span>↗</span>
+</button>
 
     </nav>
   );

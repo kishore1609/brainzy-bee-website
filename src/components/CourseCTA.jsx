@@ -1,13 +1,28 @@
-import React, { useState } from "react";
+
+import React, { useState, useEffect } from "react";
 import "./CourseCTA.css";
 
 function CourseCTA() {
   const [showForm, setShowForm] = useState(false);
 
+  // Open the same form when Navbar Grab Offer is clicked
+  useEffect(() => {
+    const handleOpenForm = () => {
+      setShowForm(true);
+    };
+
+    window.addEventListener("openCourseForm", handleOpenForm);
+
+    return () => {
+      window.removeEventListener("openCourseForm", handleOpenForm);
+    };
+  }, []);
+
+  // WhatsApp form submission
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const formData = new FormData(e.target);
+    const formData = new FormData(e.currentTarget);
 
     const name = formData.get("name");
     const whatsapp = formData.get("whatsapp");
@@ -22,28 +37,27 @@ function CourseCTA() {
 
 *Name:* ${name}
 
-*WhatsApp Number:* ${whatsapp}
+*Contact Number:* ${whatsapp}
 
 *Education:* ${education}
 
 *Batch:* ${batch}
 
-*Investment:* ${investment}
-
 *Enrollment Timeline:* ${timeline}
 
 *Why did you choose Montessori?*
 ${reason}
-    `;
+`;
 
-    // Replace with your institute WhatsApp number
-    const phoneNumber = "8838735994";
+    // Institute WhatsApp number with India country code
+    const phoneNumber = "918838735994";
 
-    const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    const whatsappURL =
+      `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
-    window.open(whatsappURL, "_blank");
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
-    e.target.reset();
+    e.currentTarget.reset();
     setShowForm(false);
   };
 
@@ -58,6 +72,7 @@ ${reason}
       </p>
 
       <button
+        type="button"
         className="cta-enroll-btn"
         onClick={() => setShowForm(true)}
       >
@@ -69,19 +84,18 @@ ${reason}
           className="form-overlay"
           onClick={() => setShowForm(false)}
         >
-
           <div
             className="form-box"
             onClick={(e) => e.stopPropagation()}
           >
 
             <button
-              type="button"
-              className="form-close"
-              onClick={() => setShowForm(false)}
-            >
-              
-            </button>
+  type="button"
+  className="form-close"
+  onClick={() => setShowForm(false)}
+  aria-label="Close form"
+>
+</button>
 
             <h2>Enroll Now</h2>
 
@@ -99,19 +113,21 @@ ${reason}
                 required
               />
 
-              <label>WhatsApp Number :</label>
+              <label>Contact Number :</label>
               <input
                 type="tel"
                 name="whatsapp"
                 placeholder="Enter WhatsApp number"
                 pattern="[0-9]{10}"
-                maxLength="10"
+                maxLength={10}
                 required
               />
 
               <label>Education :</label>
               <select name="education" required defaultValue="">
-                <option value="" disabled>Select your education</option>
+                <option value="" disabled>
+                  Select your education
+                </option>
                 <option value="10th">10th</option>
                 <option value="12th">12th</option>
                 <option value="UG">UG</option>
@@ -120,19 +136,11 @@ ${reason}
 
               <label>Batches :</label>
               <select name="batch" required defaultValue="">
-                <option value="" disabled>Select batch</option>
+                <option value="" disabled>
+                  Select batch
+                </option>
                 <option value="Weekdays">Weekdays</option>
                 <option value="Weekends">Weekends</option>
-              </select>
-
-              <label>
-                Is it okay for you to spend ₹40,000 to change your life?
-              </label>
-
-              <select name="investment" required defaultValue="">
-                <option value="" disabled>Select your answer</option>
-                <option value="Okay">Okay</option>
-                <option value="Not sure">Not sure</option>
               </select>
 
               <label>
@@ -140,11 +148,17 @@ ${reason}
               </label>
 
               <select name="timeline" required defaultValue="">
-                <option value="" disabled>Select your timeline</option>
+                <option value="" disabled>
+                  Select your timeline
+                </option>
                 <option value="Immediately">Immediately</option>
                 <option value="Within a week">Within a week</option>
-                <option value="Within this month">Within this month</option>
-                <option value="After few months">After few months</option>
+                <option value="Within this month">
+                  Within this month
+                </option>
+                <option value="After few months">
+                  After few months
+                </option>
               </select>
 
               <label>
@@ -154,15 +168,15 @@ ${reason}
               <textarea
                 name="reason"
                 placeholder="Tell us your reason..."
-                rows="3"
+                rows={3}
               />
 
               <button type="submit" className="form-submit">
-                Submit Application ↗
+                Send Call Request ↗
               </button>
 
-            </form>
 
+            </form>
           </div>
         </div>
       )}
