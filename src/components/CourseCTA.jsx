@@ -117,7 +117,7 @@ ${reason}
               <input
                 type="tel"
                 name="whatsapp"
-                placeholder="Enter WhatsApp number"
+                placeholder="Enter Contact number"
                 pattern="[0-9]{10}"
                 maxLength={10}
                 required
