@@ -1,0 +1,249 @@
+/* CTA SECTION */
+.course-cta {
+  width: 100%;
+  padding: 45px 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.course-cta h2 {
+  color: var(--midnight);
+  font-family: "Outfit", sans-serif;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.cta-description {
+  width: 100%;
+  max-width: 650px;
+  margin: 15px auto 25px;
+  color: var(--grey);
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* ENROLL BUTTON */
+.cta-enroll-btn {
+  padding: 14px 32px;
+  background: var(--neon);
+  color: var(--midnight);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta-enroll-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(183, 255, 60, 0.25);
+}
+
+/* FORM OVERLAY */
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* FORM BOX */
+.form-box {
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--ivory-white);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: left;
+  position: relative;
+  box-sizing: border-box;
+  animation: formAppear 0.3s ease;
+}
+
+@keyframes formAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CLOSE BUTTON */
+.form-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  color: var(--midnight);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* FORM HEADING */
+.form-box h2 {
+  color: var(--midnight);
+  font-family: "Outfit", sans-serif;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.form-subtitle {
+  color: var(--grey);
+  font-size: 14px;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+/* LABELS */
+.form-box label {
+  display: block;
+  color: var(--midnight);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+/* INPUTS */
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--midnight);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+  border-color: var(--neon);
+  box-shadow: 0 0 0 3px rgba(183, 255, 60, 0.18);
+}
+
+.form-box textarea {
+  resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.form-submit {
+  width: 100%;
+  padding: 14px;
+  margin-top: 5px;
+  background: var(--neon);
+  color: var(--midnight);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.form-submit:hover {
+  background: #a5ed2d;
+  transform: translateY(-2px);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .course-cta h2 {
+    font-size: 27px;
+  }
+
+  .cta-description {
+    font-size: 15px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .course-cta {
+    padding: 35px 15px;
+  }
+
+  .course-cta h2 {
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  .cta-description {
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 0 8px;
+  }
+
+  .cta-enroll-btn {
+    width: 100%;
+    max-width: 260px;
+    padding: 13px 20px;
+    font-size: 15px;
+  }
+
+  .form-overlay {
+    padding: 10px;
+  }
+
+  .form-box {
+    padding: 25px 18px;
+    max-height: 92vh;
+    border-radius: 12px;
+  }
+
+  .form-box h2 {
+    font-size: 23px;
+  }
+
+  .form-box label {
+    font-size: 13px;
+  }
+
+  .form-box input,
+  .form-box select,
+  .form-box textarea {
+    padding: 11px;
+    font-size: 14px;
+  }
+
+  .form-submit {
+    font-size: 15px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 350px) {
+  .course-cta h2 {
+    font-size: 21px;
+  }
+
+  .cta-description {
+    font-size: 13px;
+  }
+
+  .form-box {
+    padding: 22px 14px;
+  }
+}

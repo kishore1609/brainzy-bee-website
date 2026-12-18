@@ -1,0 +1,552 @@
+
+/* =================================
+   OFFER SECTION
+================================= */
+
+.offer-section {
+  width: 100%;
+  padding: 45px 20px 70px;
+  background: var(--ivory);
+  color: var(--midnight);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* OFFER ALERT */
+
+.offer-alert {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #e63946;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.live-dot {
+  width: 10px;
+  height: 10px;
+  background: #e63946;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+/* MAIN HEADLINE */
+
+.main-headline {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(30px, 5vw, 55px);
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.main-headline span {
+  color: #75a900;
+}
+
+/* DATE */
+
+.offer-date {
+  font-size: 15px;
+  color: var(--grey);
+  margin-bottom: 20px;
+}
+
+.offer-date span {
+  color: var(--midnight);
+  font-weight: 700;
+}
+
+/* OFFER MESSAGE */
+
+.offer-message {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.offer-message span {
+  font-weight: 800;
+}
+
+/* PRICE */
+
+.price-text {
+  margin: 25px auto 45px;
+}
+
+.price-text del {
+  color: #888;
+  font-size: 22px;
+}
+
+.price-text h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(38px, 6vw, 55px);
+  font-weight: 800;
+  color: #75a900;
+  margin: 8px 0;
+}
+
+.price-text h2 span {
+  font-size: 25px;
+}
+
+.price-text p {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* COURSE TITLE */
+
+.course-title {
+  max-width: 850px;
+  margin: 0 auto 35px;
+}
+
+.course-title h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.3;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.course-title h2 span {
+  color: #75a900;
+}
+
+.course-title p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.course-title .p {
+  color: var(--grey);
+}
+
+/* GUARANTEE */
+
+.guarantee-text {
+  display: inline-block;
+  margin: 20px auto 40px;
+  padding: 13px 22px;
+  background: var(--neon);
+  color: var(--midnight);
+  border-radius: 6px;
+  font-size: clamp(16px, 3vw, 22px);
+  font-weight: 900;
+}
+
+/* =================================
+   TRAINING DETAILS
+================================= */
+
+.training-details {
+  max-width: 950px;
+  margin: 0 auto 65px;
+  padding: 35px 25px;
+  background: var(--ivory-white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  text-align: left;
+}
+
+.training-main-title {
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(27px, 4vw, 38px);
+  line-height: 1.3;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.training-main-title span {
+  color: #75a900;
+}
+
+.training-subtitle {
+  text-align: center;
+  font-size: 21px;
+  margin-bottom: 25px;
+}
+
+/* TRAINING LIST */
+
+.training-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  padding: 0;
+  margin: 0 0 40px;
+}
+
+.training-list li {
+  position: relative;
+  padding: 13px 12px 13px 38px;
+  background: var(--ivory);
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.training-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 13px;
+  color: #75a900;
+  font-weight: 900;
+}
+
+/* INFO SECTIONS */
+
+.training-info-section {
+  margin-top: 35px;
+}
+
+.training-info-section h3,
+.course-details-highlight h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.training-info-section h3::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  background: var(--neon);
+  margin-top: 8px;
+}
+
+/* ELIGIBILITY */
+
+.eligibility-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.eligibility-list span {
+  padding: 11px 16px;
+  background: var(--midnight);
+  color: white;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* COURSE DETAILS */
+
+.course-details-highlight {
+  margin-top: 40px;
+  padding: 25px;
+  background: var(--midnight);
+  color: white;
+  border-radius: 10px;
+}
+
+.course-details-highlight h3 {
+  text-align: center;
+  color: white;
+}
+
+.course-details-highlight h3 span {
+  color: var(--neon);
+}
+
+.detail-item {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  vertical-align: top;
+  width: 32%;
+  min-height: 125px;
+  padding: 15px 8px;
+  text-align: center;
+}
+
+.detail-item h4 {
+  font-size: 23px;
+  color: var(--neon);
+  margin-bottom: 5px;
+}
+
+.detail-item p {
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.detail-item span {
+  color: #ccc;
+  font-size: 12px;
+}
+
+/* CAREER */
+
+.career-section ul {
+  padding-left: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.career-section li {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* PLACEMENT */
+
+.placement-section {
+  padding: 22px;
+  background: var(--ivory);
+  border-left: 4px solid var(--neon);
+  border-radius: 5px;
+}
+
+.placement-section p {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* =================================
+   RECRUITER & STUDENT HEADINGS
+================================= */
+
+.student-heading,
+.student-opinions {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 65px auto 30px;
+  padding: 0 12px;
+  text-align: center;
+}
+
+.student-heading h3,
+.student-opinions h3 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--midnight);
+  font-size: clamp(20px, 2.5vw, 27px);
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+}
+
+.student-heading span,
+.student-opinions span {
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+/* =================================
+   RECRUITER & STUDENT VIDEO GALLERIES
+================================= */
+
+.recruiter-videos,
+.student-opinion-videos {
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto 60px;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  align-items: start;
+  gap: 22px;
+}
+
+/* VIDEO CONTAINER */
+
+.recruiter-videos .video-item,
+.student-opinion-videos .video-item {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: var(--midnight);
+  border: 1.5px solid var(--neon);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* VIDEO HOVER */
+
+.recruiter-videos .video-item:hover,
+.student-opinion-videos .video-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(183, 255, 60, 0.2);
+}
+
+/* VIDEO PLAYER */
+
+.recruiter-videos video,
+.student-opinion-videos video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: var(--midnight);
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 768px) {
+
+  .offer-section {
+    padding: 35px 15px 50px;
+  }
+
+  .training-details {
+    padding: 25px 18px;
+  }
+
+  .recruiter-videos,
+  .student-opinion-videos {
+    gap: 15px;
+    padding: 0 12px;
+  }
+
+  .recruiter-videos .video-item,
+  .student-opinion-videos .video-item {
+    border-radius: 9px;
+  }
+
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .offer-section {
+    padding: 30px 12px 45px;
+  }
+
+  .offer-alert {
+    font-size: 11px;
+  }
+
+  .offer-message,
+  .course-title p {
+    font-size: 14px;
+  }
+
+  .training-details {
+    padding: 22px 13px;
+  }
+
+  .training-list {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .training-list li {
+    font-size: 13px;
+  }
+
+  .training-subtitle {
+    font-size: 17px;
+  }
+
+  .eligibility-list {
+    gap: 7px;
+  }
+
+  .eligibility-list span {
+    font-size: 10px;
+    padding: 9px 10px;
+  }
+
+  .course-details-highlight {
+    padding: 18px 8px;
+  }
+
+  .detail-item {
+    width: 100%;
+    min-height: auto;
+    padding: 15px 5px;
+    border-bottom: 1px solid #444;
+  }
+
+  .career-section ul {
+    grid-template-columns: 1fr;
+  }
+
+  .student-heading,
+  .student-opinions {
+    gap: 6px;
+    margin: 45px auto 22px;
+  }
+
+  .student-heading h3,
+  .student-opinions h3 {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .student-heading span,
+  .student-opinions span {
+    font-size: 15px;
+  }
+
+  .recruiter-videos,
+  .student-opinion-videos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+    padding: 0 5px;
+    margin: 20px auto 40px;
+  }
+
+  .recruiter-videos .video-item,
+  .student-opinion-videos .video-item {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 350px) {
+
+  .main-headline {
+    font-size: 27px;
+  }
+
+  .student-heading h3,
+  .student-opinions h3 {
+    font-size: 14px;
+  }
+
+  .recruiter-videos,
+  .student-opinion-videos {
+    gap: 8px;
+    padding: 0 4px;
+  }
+
+}
